@@ -5,7 +5,7 @@
     <td width="50%">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://avatars.githubusercontent.com/u/5225?v=4" />
-        <img src="https://avatars.githubusercontent.com/u/5225?v=4" width="160" height="160" style="border-radius: 50%; border: 2px solid #2d2d2d;" alt="Foto de perfil do GitHub" />
+        <img src="[https://avatars.githubusercontent.com/u/5225?v=4](https://avatars.githubusercontent.com/u/5265500?v=4&size=64)" width="160" height="160" style="border-radius: 50%; border: 2px solid #2d2d2d;" alt="Foto de perfil do GitHub" />
       </picture>
     </td>
     <td width="50%" style="padding-left: 2rem; vertical-align: middle;">
